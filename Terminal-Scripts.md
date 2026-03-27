@@ -1,0 +1,1 @@
+here has the terminal scripts used
