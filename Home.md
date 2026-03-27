@@ -13,8 +13,6 @@ Information about the history and milestones of this project in addition to next
 
 Information about the use and usability of code used throughout this project can be found in the various scripting Wiki pages, including [Python Scripts](https://github.com/lopezbec/Covid_Geo_LLM_Analysis/wiki/Python-Scripts), [SLURM Scripts](https://github.com/lopezbec/Covid_Geo_LLM_Analysis/wiki/SLURM-Scripts), and [Terminal Scripts](https://github.com/lopezbec/Covid_Geo_LLM_Analysis/wiki/Terminal-Scripts). 
 
-- Python scripts are based in Python are were used to handle the reading and manipulating of files of the dataset. 
-
-- SLURM scripts are based in Linux and were used to perform operations on the files, including passing to the python scripts, that necessitated communication to Lafayette College's High Performance Cluster (HPC). 
-
-- Terminal scripts are based in Linux and were used to call various SLURM scripts. 
+* Python scripts are based in Python are were used to handle the reading and manipulating of files of the dataset. 
+*  SLURM scripts are based in Linux and were used to perform operations on the files, including passing to the python scripts, that necessitated communication to Lafayette College's High Performance Cluster (HPC). 
+*  Terminal scripts are based in Linux and were used to call various SLURM scripts. 
