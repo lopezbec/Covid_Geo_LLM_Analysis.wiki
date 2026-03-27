@@ -31,9 +31,20 @@ The following Mermaid diagram lists David Broczkowski's progress on this researc
       X(Created Github Wiki: 3/26/26)
 
       A-->B;
-      A-->C;
-      B-->D;
+      B-->C;
       C-->D;
+      A-->E;
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
 ```
 
 Below are specifics about each progress point:
