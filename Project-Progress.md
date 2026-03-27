@@ -63,4 +63,28 @@ graph TD;
 
 Within each branch, there may be additional subbranches that track certain tasks, such as the internal test set subbranch in the research, documentation, and testing branch. Nodes are attempted to be shown in sequential order and grouped by general category. Below is a short description of each node:
 
-1. helelo
+1. Began the project with reverse geolocation completed by another student. Began formulating ideas of how to extract information using prompting.
+2. Began background research into NLP, current models that used social media posts with COVID-19, types of extraction already done.
+3. Created first prompt with a variety of information to extract from the tweet's text.
+4. Removed various extraction information from the prompt due to poor academic support and redundancy. 
+5. Created unzipping script for the tweets stored in the .zip files. 
+6. Created script to count the number of geolocated files we had, as the previous one was faulty, to create an inventory and check numbers.
+7. Made the decision to restrict the tweets we would process to only English tweets. 
+8. Identified first problems with the old dataset on Firebird, found a large number of missing hour files.
+9. Created a script to inventory the entire dataset and compare it to the reverse geolocated numbers and GitHub repo summary .csv files.
+10. Found 3 Cases where data could be recovered from varying additional datasets. 
+11. Successfully restored all data for cases 1 and 3. 
+12. Successfully restored all data for case 2.
+13. Ran an updated inventory of the dataset and found to only be missing a few hundred files, therefore recovering the original dataset with minimal data loss. At this point, ran the unzipping script again to extract all geolocated tweets to a separate folder in an unzipped format.
+14. Created a set of instructions for users to label chosen tweets for internal testing of the prompt. 
+15. Shifted prompt topic focus from extract qualities to identifying COVID-19 on a scale format. 
+16. Performed additional background research to support the new prompt topic.
+17. Created the first draft of the prompt with the new topic. 
+18. Refined the prompt using additional research and removing redundancies. 
+19. Inventoried the English Geolocated Tweets to gain a better sense of cost for API calling.
+20. Revised the API Call script using the new prompt and removed the unzipping dependency needed (to unzip the file and then process the jsons in the unzipped file) as it was no longer needed.
+21. Ran all of the geolocated files for 2020 through the API and stored their output.
+22. Updated the labeling instructions to reflect the new prompt and labeled data again to match the new format.
+23. Ran the labeling set through the API for comparison with the labels. 
+24. Inventoried the English geolocated tweets from the U.S. as we will be later processing only U.S. English Geolocated tweets instead of English Geolocated Tweets.
+25. Merged the reverse geolocated informaton, api output, and file information into one csv for exploratory data analysis (EDA).
