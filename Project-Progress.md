@@ -1,4 +1,8 @@
-Figure 1: Mermaid Diagram of Project Progress Milestones
+## Mermaid Diagram
+
+The Mermaid Diagram above lists major milestones of the project, the date they were achieved, and a number for future reference. 
+
+*Figure 1: Mermaid Diagram of Project Progress Milestones*
 ```mermaid
 graph TD;
     A("(1) Began Project: 5/26/25")
@@ -56,7 +60,7 @@ graph TD;
     N-->V;
     V-->W;
 ```
- The Mermaid Diagram above lists major milestones of the project, the date they were achieved, and a number for future reference. The main project is split into two branches. 
+The main project is split into two branches. 
 
 - Script Creation and Code (Left)
 - Research, Documentation, and Testing (Right)
