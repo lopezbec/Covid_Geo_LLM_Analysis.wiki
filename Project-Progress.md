@@ -34,16 +34,28 @@ The following Mermaid diagram lists David Broczkowski's progress on this researc
       B-->C;
       C-->D;
       A-->E;
-      
-      
-      
-      
-      
-      
-      
-      
-      
-      
+      E-->F;
+      F-->G;
+      G-->H;
+      H-->J;
+      J-->K;
+      J-->L;
+      H-->I;
+      I-->M;
+      K-->M;
+      L-->M;
+      D-->N;
+      D-->O;
+      O-->P;
+      P-->Q;
+      Q-->R;
+      M-->S;
+      R-->T;
+      S-->T;
+      T-->U;
+      U-->V;
+      V-->W;
+      R-->X;
       
 ```
 
