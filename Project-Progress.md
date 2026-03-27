@@ -1,6 +1,6 @@
 ## Mermaid Diagram
 
-The Mermaid Diagram above lists major milestones of the project, the date they were achieved, and a number for future reference. 
+The Mermaid Diagram below lists major milestones of the project, the date they were achieved, and a number for future reference. 
 
 *Figure 1: Mermaid Diagram of Project Progress Milestones*
 ```mermaid
@@ -91,4 +91,11 @@ Within each branch, there may be additional subbranches that track certain tasks
 22. Updated the labeling instructions to reflect the new prompt and labeled data again to match the new format.
 23. Ran the labeling set through the API for comparison with the labels. 
 24. Inventoried the English geolocated tweets from the U.S. as we will be later processing only U.S. English Geolocated tweets instead of English Geolocated Tweets.
-25. Merged the reverse geolocated informaton, api output, and file information into one csv for exploratory data analysis (EDA).
+25. Merged the reverse geolocated informaton, api output, and file information into one csv for EDA.
+
+## Next Steps
+
+Projected next steps of this project include:
+- Performing exploratory data analysis (EDA) on the output of the 2020 English geolocated tweets. 
+- Additional labeling of the internal test set with multiple individuals.
+- Comparison of the labeling set to the API output for accuracy. 
