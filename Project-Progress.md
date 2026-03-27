@@ -18,7 +18,7 @@ graph TD;
     K("Completed Case 1 and 3: 8/4/25")
     L("Completed Case 2: 8/11/25")
     M("Recovered Original Dataset: 8/11/25")
-    N("Created Instruction Set Labeling: 1/5/26")
+    N("Created Internal Test Set Labeling Instructions: 1/5/26")
     O("Shifted Prompt Topic: 1/9/26")
     P("Background Research: 1/9/26")
     Q("Created First Prompt: 1/9/26")
@@ -26,9 +26,11 @@ graph TD;
     S("Inventoried English Geolocated Tweets: 1/15/26")
     T("Revised API Call Script: 1/20/26")
     U("2020 English Geolocated Ran by API: 1/21/26")
-    V("Inventoried English U.S. Geolocated Tweets: 2/1/26")
-    W("Merged API Output and Rev. Geo Info for English U.S.: 2/27/26")
-    X("Created Github Wiki: 3/26/26")
+    V("Updated Labeling Instructions and Labeled Data: 1/21/26")
+    W("Ran Labeling Set Through API: 1/22/26")
+    X("Inventoried English U.S. Geolocated Tweets: 2/1/26")
+    Y("Merged API Output and Rev. Geo Info for English U.S.: 2/27/26")
+    Z("Created Github Wiki: 3/26/26")
     A-->B;
     B-->C;
     C-->D;
@@ -52,9 +54,11 @@ graph TD;
     R-->T;
     S-->T;
     T-->U;
-    U-->V;
+    U-->X;
+    X-->Y;
+    R-->Z;
+    N-->V;
     V-->W;
-    R-->X;
 ```
 
 Below are specifics about each progress point:
