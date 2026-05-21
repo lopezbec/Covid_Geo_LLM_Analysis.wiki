@@ -99,3 +99,5 @@ Projected next steps of this project include:
 - Performing exploratory data analysis (EDA) on the output of the 2020 English geolocated tweets. 
 - Additional labeling of the internal test set with multiple individuals.
 - Comparison of the labeling set to the API output for accuracy. 
+
+**see ...lab/resources/reports**
